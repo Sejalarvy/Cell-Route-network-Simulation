@@ -6,7 +6,7 @@ A command-line simulation of a mobile network: phone towers, weighted links betw
 
 I wanted to actually implement the core data structures myself instead of just calling `std::unordered_map` or `std::priority_queue`. So everything here is hand-rolled from scratch in C++, with no STL containers in the core logic:
 
-- **HashMap** — a phone-number-to-tower lookup, built with separate chaining (linked-list buckets) and a simple polynomial rolling hash.
+- **HashMap** — a phone-number-to-tower lookup, built with separate chaining (i.e. linked-list buckets) and a simple polynomial rolling hash.
 - **Graph** — the network itself, an adjacency list built from hand-rolled linked lists, with towers as nodes and weighted undirected links as edges.
 - **MinHeap** — an array-based binary min-heap, used as the priority queue for Dijkstra's algorithm.
 - **Queue** — an array-based circular queue, used as the BFS frontier.
